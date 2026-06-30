@@ -1,0 +1,172 @@
+canonical_identifier: bkk:krp/KR5e0067/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5e0067/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 仙傳外科祕方
+  date: '2015-08-29 02:17:06.636868'
+  source:
+    repository: kanripo
+    path: KR5e0067
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0067_000-HFL.yaml, hash: 'sha256:025c8b195ecc2f967a1bded412dfed8d5727216806bb5e1f5ab9586f19493f5c'}
+  - {seq: 1, filename: KR5e0067_001-HFL.yaml, hash: 'sha256:0fd078a11b2e3ecc432a0330d1428bd28717a9e84b1c539761cbc9db24c2d6bf'}
+  - {seq: 2, filename: KR5e0067_002-HFL.yaml, hash: 'sha256:6c4f9e7a4ea840eb97c13a04b496c877a64984c295cf74585523a8730f62e3e5'}
+  - {seq: 3, filename: KR5e0067_003-HFL.yaml, hash: 'sha256:64647ad53515127be7fd670d2b80570323f2be5db0c05396080b962e18d13f9b'}
+  - {seq: 4, filename: KR5e0067_004-HFL.yaml, hash: 'sha256:d0f18f2d26a225f35e0151ac8b256615b12d1888d9150c38889a3f1f580c5834'}
+  - {seq: 5, filename: KR5e0067_005-HFL.yaml, hash: 'sha256:7ec3fa137b2928825c8b69eca3b5005fa90758c5e1c75fa8ef441e8ee78e39d2'}
+  - {seq: 6, filename: KR5e0067_006-HFL.yaml, hash: 'sha256:7e6d2ef9585c11b802e12e3a7b4011258f82a523b522315c5e6b784d45683a51'}
+  - {seq: 7, filename: KR5e0067_007-HFL.yaml, hash: 'sha256:d2ac798b9ff6d035eaa908df0c7f5e04059b7d63f2abe27315091cc2571b05b3'}
+  - {seq: 8, filename: KR5e0067_008-HFL.yaml, hash: 'sha256:8b0a322824da66e8b3ea525c27bd4d2bd06f1474df2d4ad866408a52df4514f8'}
+  - {seq: 9, filename: KR5e0067_009-HFL.yaml, hash: 'sha256:be6841052285e82ab33ac23cf647daa1fea7f8c7a41d2be8c3690e5cfbf77a20'}
+  - {seq: 10, filename: KR5e0067_010-HFL.yaml, hash: 'sha256:d3fcca07460975ed76757bb02dd0cf91e8f11d50f4a197ea77bc4faba1e3b382'}
+  - {seq: 11, filename: KR5e0067_011-HFL.yaml, hash: 'sha256:701754decbda0f9f179534bf7659431a3de5d2f73b452c8dd0dfbbe29637094c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5e0067_000-HFL.markers.yaml, hash: 'sha256:bc96fe220dcd515338aa3fb57d8c42853a5c415da24a6ad9ffc640ac0e41d950'}
+  - {seq: 1, role: markers, filename: assets/KR5e0067_001-HFL.markers.yaml, hash: 'sha256:c573af41b36684b7b71f35d6c962fd33461ada3d7b7102ddcf3eb56205786eef'}
+  - {seq: 2, role: markers, filename: assets/KR5e0067_002-HFL.markers.yaml, hash: 'sha256:10770b9dd13faef9aefcf1f45b24707d5e3817937d4e9aaf8d93f0d9acde056f'}
+  - {seq: 3, role: markers, filename: assets/KR5e0067_003-HFL.markers.yaml, hash: 'sha256:1eba79dc312d993be7c76ba4880945ddd61766ad99b7863d0ac174f239178fcc'}
+  - {seq: 4, role: markers, filename: assets/KR5e0067_004-HFL.markers.yaml, hash: 'sha256:887a531d44d236a91b057c9948a84d17df52a6077d4150185498e62fe40b5e59'}
+  - {seq: 5, role: markers, filename: assets/KR5e0067_005-HFL.markers.yaml, hash: 'sha256:cbcf7f0d1e6bcad4ebb640cdfa2c8f3b2b9fc187f6e7965b0e3673de2b10908a'}
+  - {seq: 6, role: markers, filename: assets/KR5e0067_006-HFL.markers.yaml, hash: 'sha256:2bb0d1bf5dbdfed838a3393d293e2269b6d8fdb83a97997c7b0127a3c8166aa5'}
+  - {seq: 7, role: markers, filename: assets/KR5e0067_007-HFL.markers.yaml, hash: 'sha256:badb7c7735c38e975b05345e9852049fcd16c1082a93ff09a1ce84384f8f5208'}
+  - {seq: 8, role: markers, filename: assets/KR5e0067_008-HFL.markers.yaml, hash: 'sha256:1cd4da93e88f13947a7a61ecf39844c0d96b5da11ad6f8ec67d7e230f4eed40b'}
+  - {seq: 9, role: markers, filename: assets/KR5e0067_009-HFL.markers.yaml, hash: 'sha256:9c801ea667ddf5e8be2fb6b3ac7540094d92ce91f69df188b09481525d4ebb94'}
+  - {seq: 10, role: markers, filename: assets/KR5e0067_010-HFL.markers.yaml, hash: 'sha256:5258c6774f0fd812c79dd3f2a2fbaf0222de655074e42f106d4da4a343bb5afa'}
+  - {seq: 11, role: markers, filename: assets/KR5e0067_011-HFL.markers.yaml, hash: 'sha256:120ac0ff09ff0ead002ac0557d3c89854ec21d51445a71a04615f21c6021a52f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5e0067_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 878
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5e0067_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 4123
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5e0067_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 2090
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5e0067_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 2420
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5e0067_HFL_004-001a
+    span:
+    - body
+    - 0
+    - 3633
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR5e0067_HFL_005-001a
+    span:
+    - body
+    - 0
+    - 1963
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR5e0067_HFL_006-001a
+    span:
+    - body
+    - 0
+    - 2284
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR5e0067_HFL_007-001a
+    span:
+    - body
+    - 0
+    - 1873
+  label: juan 007
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR5e0067_HFL_008-001a
+    span:
+    - body
+    - 0
+    - 5448
+  label: juan 008
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR5e0067_HFL_009-001a
+    span:
+    - body
+    - 0
+    - 4469
+  label: juan 009
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR5e0067_HFL_010-001a
+    span:
+    - body
+    - 0
+    - 11047
+  label: juan 010
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR5e0067_HFL_011-001a
+    span:
+    - body
+    - 0
+    - 8225
+  label: juan 011
+  type: section
+  level: 1
+hash: sha256:26ddd62fef6f4125e696b04813dbd385b51b56c6038998c4335d869ca8cfe90f

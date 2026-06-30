@@ -1,0 +1,172 @@
+canonical_identifier: bkk:krp/KR5e0067/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5e0067/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 仙傳外科祕方
+  date: '2015-08-29 02:17:06.636868'
+  source:
+    repository: kanripo
+    path: KR5e0067
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0067_000-ZTDZ.yaml, hash: 'sha256:f539a9e91401a8573f7cc4b046973d7da4e85a458b981ef7b7164ee7dcdf0f8c'}
+  - {seq: 1, filename: KR5e0067_001-ZTDZ.yaml, hash: 'sha256:60620bd0ea97dedcd7b21d71f1e5d82a2ed46aac5ce4b1f39fd53aa1603a0124'}
+  - {seq: 2, filename: KR5e0067_002-ZTDZ.yaml, hash: 'sha256:953a4839401a6b82a9d0e23e118d1895d927eb539a9c35e568a4701b34199620'}
+  - {seq: 3, filename: KR5e0067_003-ZTDZ.yaml, hash: 'sha256:5482b98c0f3545bc920457b7009a4654d3991c51df3898dba78d1828cf00abcd'}
+  - {seq: 4, filename: KR5e0067_004-ZTDZ.yaml, hash: 'sha256:ba7475c2ed286cb58af7572cb948394a58c288ebd9a34d5e58150cc792c8b8d1'}
+  - {seq: 5, filename: KR5e0067_005-ZTDZ.yaml, hash: 'sha256:d6c5cf5006e2d17f6fc4ad056d824db79ba120bf032eccfda4c7e9255edf6645'}
+  - {seq: 6, filename: KR5e0067_006-ZTDZ.yaml, hash: 'sha256:6b85482727940069247b79a19223958be260186fe24f4d8d267fc2112f36ee02'}
+  - {seq: 7, filename: KR5e0067_007-ZTDZ.yaml, hash: 'sha256:c63897644365272b0cf995cd8f736a41b00eb668b193f8d303ee1119770b95e2'}
+  - {seq: 8, filename: KR5e0067_008-ZTDZ.yaml, hash: 'sha256:7222f416dcd64ee675c945a312f6c850c519bb48a2d70dd7e9178f40021b7791'}
+  - {seq: 9, filename: KR5e0067_009-ZTDZ.yaml, hash: 'sha256:6096116f1a64d4ad7c9ebd07cca9636058a004d8850c497c26291dcae3a20a24'}
+  - {seq: 10, filename: KR5e0067_010-ZTDZ.yaml, hash: 'sha256:26b7fbf19960d6fd834c97e3045e9d104b97927e3e1bd8490d4ca435210f0dcf'}
+  - {seq: 11, filename: KR5e0067_011-ZTDZ.yaml, hash: 'sha256:f15a0744ee45dc18a13f8fde7527d0d982eb2d44a575aa3982e3ccf8827a8ac3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5e0067_000-ZTDZ.markers.yaml, hash: 'sha256:c6f537f5e9af99c7ddb2a3f5de88346f75e5c7735e1836cc49e8bf262c571add'}
+  - {seq: 1, role: markers, filename: assets/KR5e0067_001-ZTDZ.markers.yaml, hash: 'sha256:3209d4096768613e8030b089b37304f81b0fb9ee99be8f97bfe570429c45e4cf'}
+  - {seq: 2, role: markers, filename: assets/KR5e0067_002-ZTDZ.markers.yaml, hash: 'sha256:03d72e7c56f75611dd5f73f64487fdfe8c27cecc8ae2259193c007c3d782aec2'}
+  - {seq: 3, role: markers, filename: assets/KR5e0067_003-ZTDZ.markers.yaml, hash: 'sha256:1a765cd56815004709e7bead730d507aa4d57c73a0dbef52257c2c34279b1011'}
+  - {seq: 4, role: markers, filename: assets/KR5e0067_004-ZTDZ.markers.yaml, hash: 'sha256:d77554d7e828193f4f9b404de6cd6a8ae27c69d0bc23a4c697e930f246db20b6'}
+  - {seq: 5, role: markers, filename: assets/KR5e0067_005-ZTDZ.markers.yaml, hash: 'sha256:63e62067cb086466e6d388fc8e6a31a3fa553e303d7036b95a4078e6eba1aed7'}
+  - {seq: 6, role: markers, filename: assets/KR5e0067_006-ZTDZ.markers.yaml, hash: 'sha256:bfb5e217f040c8fa9b68876cec284fbcce212eef0900f8ef729e310e212907f0'}
+  - {seq: 7, role: markers, filename: assets/KR5e0067_007-ZTDZ.markers.yaml, hash: 'sha256:e1191754d7f44cd973e587a0d523a94a14782bdc4baac741fe70aecaf35068fb'}
+  - {seq: 8, role: markers, filename: assets/KR5e0067_008-ZTDZ.markers.yaml, hash: 'sha256:a21102c14cedebae63ebfcfb54b323d397dee84f65d57a40b9a6bb23a3ff600a'}
+  - {seq: 9, role: markers, filename: assets/KR5e0067_009-ZTDZ.markers.yaml, hash: 'sha256:0387dcc13ef42aa3292de40cbdc2140415b16ec311ec38082dad09ecabfcfa80'}
+  - {seq: 10, role: markers, filename: assets/KR5e0067_010-ZTDZ.markers.yaml, hash: 'sha256:a8ad24ee1d9a866f595c624737ee27cffa3e40bdb0e6dcee2cb2cbf45618f77d'}
+  - {seq: 11, role: markers, filename: assets/KR5e0067_011-ZTDZ.markers.yaml, hash: 'sha256:aef4fe01a6a8373a5c311fd4198cf59f5e2af6f2f78b02edd8421e062fdcad8e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5e0067_SJB_000-260659b
+    span:
+    - body
+    - 0
+    - 878
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5e0067_SJB_001-260660b
+    span:
+    - body
+    - 0
+    - 4123
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5e0067_SJB_002-260665a
+    span:
+    - body
+    - 0
+    - 2090
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5e0067_SJB_003-260667b
+    span:
+    - body
+    - 0
+    - 2420
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5e0067_SJB_004-260670a
+    span:
+    - body
+    - 0
+    - 3633
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR5e0067_SJB_005-260675a
+    span:
+    - body
+    - 0
+    - 1963
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR5e0067_SJB_006-260678a
+    span:
+    - body
+    - 0
+    - 2284
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR5e0067_SJB_007-260681b
+    span:
+    - body
+    - 0
+    - 1873
+  label: juan 007
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR5e0067_SJB_008-260684a
+    span:
+    - body
+    - 0
+    - 5448
+  label: juan 008
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR5e0067_SJB_009-260691a
+    span:
+    - body
+    - 0
+    - 4469
+  label: juan 009
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR5e0067_SJB_010-260699a
+    span:
+    - body
+    - 0
+    - 11047
+  label: juan 010
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR5e0067_SJB_011-260713b
+    span:
+    - body
+    - 0
+    - 8225
+  label: juan 011
+  type: section
+  level: 1
+hash: sha256:61e0959a3fb9dc2596ae9b9045bfdc144a60f3c2462c4f0ea13d48f99f24d872
